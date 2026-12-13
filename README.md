@@ -2,8 +2,7 @@
 
 A 3D game built with Three.js and packaged with Capacitor for web, Android, and iOS.
 
-- **Play in Browser (GitHub Pages):** https://mauricegermany.github.io/Run-away-from-Bomber/
-- **Downloads (APK & IPA):** https://github.com/MauriceGermany/Run-away-from-Bomber/releases
+- **Play in Browser (GitHub Pages):** [](https://mauricegermany.github.io/Run-away-from-Bomber/)- **Downloads (APK & IPA):** https://github.com/MauriceGermany/Run-away-from-Bomber/releases
 
 ## One-Time Setup (when build from source code)
 1. Install Node.js (current LTS version): https://nodejs.org

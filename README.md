@@ -41,4 +41,4 @@ Edit `www/index.html`, then run `npx cap sync` and rebuild the app.
 
 ## Optional
 - **Lock orientation:** For Android, add `android:screenOrientation="sensorLandscape"` to the activity in `android/app/src/main/AndroidManifest.xml`. For iOS, select only Landscape under **General > Deployment Info** in Xcode.
-- **App Icon:** Run `npm i -D @capacitor/assets`, add a `1024x1024` image at `assets/icon.png`, and run `npx capacitor-assets generate`.
+- **App Icon:** download icon.png then create a folder named "assets" and place the picture into it. then Run `npm i -D @capacitor/assets`, add a `1024x1024` image at `assets/icon.png`, and run `npx capacitor-assets generate`.

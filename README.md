@@ -2,10 +2,9 @@
 
 A 3D game built with Three.js and packaged with Capacitor for web, Android, and iOS.
 
-- **Play in Browser (GitHub Pages):** https://mauricegermany.github.io/Run-away-from-Bomber/
-- **Downloads (APK & IPA):** https://github.com/MauriceGermany/Run-away-from-Bomber/releases
+Play in browser : https://mauricegermany.github.io/Run-away-from-Bomber## 
 
-## One-Time Setup
+One-Time Setup (when build from .zip file)
 1. Install Node.js (current LTS version): https://nodejs.org
 2. Run inside the project folder:
    ```bash
@@ -42,4 +41,4 @@ Edit `www/index.html`, then run `npx cap sync` and rebuild the app.
 
 ## Optional
 - **Lock orientation:** For Android, add `android:screenOrientation="sensorLandscape"` to the activity in `android/app/src/main/AndroidManifest.xml`. For iOS, select only Landscape under **General > Deployment Info** in Xcode.
-- **App Icon:** Run `npm i -D @capacitor/assets`, add a `1024x1024` image at `assets/icon.png`, and run `npx capacitor-assets generate`.
+- **App Icon:** download icon.png then create a folder named "assets" and place the picture into it. then Run `npm i -D @capacitor/assets`, add a `1024x1024` image at `assets/icon.png`, and run `npx capacitor-assets generate`.
